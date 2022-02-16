@@ -23,5 +23,18 @@ Risultato atteso: **200 - OK** con restituzione dei dati del ticket in formato J
 Risultato ricevuto:  
 ![image](https://user-images.githubusercontent.com/56095648/154172995-82f78aac-d1e7-467a-a771-bc1a80a71649.png)
 
+5. ### Modifica del ticket con errore per rimozione campo obbligatorio [customer]  
+Richiesta PUT https://wegivesupprt.net/api/tickets/x  
+Risultato atteso: **errore con header di risposta 400 - Bad Request**  
+Risultato ottenuto:  
+![image](https://user-images.githubusercontent.com/56095648/154175209-ee37fd99-d1a3-46c2-accd-8b276880d814.png)
+
+5. ### Ripristino del campo obbligatorio e nuovo tentativo di modifica  
+Richiesta PUT https://wegivesupprt.net/api/tickets/x  
+Risultato atteso: **200 - OK**  
+Risultato ottenuto:  
+![image](https://user-images.githubusercontent.com/56095648/154175126-bc9b4707-0a2d-4ef3-aeab-a8f36b2e3b92.png)
+
+
 
 
